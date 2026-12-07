@@ -14,18 +14,18 @@ This document tracks popular AI tools relevant to efficiency, mathematics, and m
 
 | Name | Description | Stars | Category | Link |
 | --- | --- | --- | --- | --- |
-| **Mathematics-for-ML** | 🧮  A collection of resources to learn mathematics for machine learning | 6,544 | Math/Mechanics | [Link](https://github.com/dair-ai/Mathematics-for-ML) |
-| **openscience** | The open-source AI workbench for scientific research | 4,456 | Math/Mechanics | [Link](https://github.com/synthetic-sciences/openscience) |
-| **awesome-AI-books** | Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning | 1,849 | Math/Mechanics | [Link](https://github.com/zslucky/awesome-AI-books) |
-| **pycm** | Multi-class confusion matrix library in Python | 1,507 | Math/Mechanics | [Link](https://github.com/sepandhaghighi/pycm) |
-| **PDEBench** | PDEBench: An Extensive Benchmark for Scientific Machine Learning | 1,240 | Math/Mechanics | [Link](https://github.com/pdebench/PDEBench) |
-| **algebrica** | Algebrica is free and open a mathematical knowledge base dedicated to clarity, structure, and conceptual coherence.  | 1,187 | Math/Mechanics | [Link](https://github.com/antoniolupetti/algebrica) |
-| **Data-Science-EBooks** | A curated collection of eBooks on Data Science, Machine Learning, and AI to help you learn and grow. | 1,013 | Math/Mechanics | [Link](https://github.com/aniketpotabatti/Data-Science-EBooks) |
-| **End-to-End-AI-for-Science** | This repository containts materials for End-to-End AI for Science | 286 | Math/Mechanics | [Link](https://github.com/openhackathons-org/End-to-End-AI-for-Science) |
+| **Mathematics-for-ML** | 🧮  A collection of resources to learn mathematics for machine learning | 6,547 | Math/Mechanics | [Link](https://github.com/dair-ai/Mathematics-for-ML) |
+| **openscience** | The open-source AI workbench for scientific research | 4,477 | Math/Mechanics | [Link](https://github.com/synthetic-sciences/openscience) |
+| **awesome-AI-books** | Some awesome AI related books and pdfs for learning and downloading, also apply some playground models for learning | 1,852 | Math/Mechanics | [Link](https://github.com/zslucky/awesome-AI-books) |
+| **pycm** | Multi-class confusion matrix library in Python | 1,506 | Math/Mechanics | [Link](https://github.com/sepandhaghighi/pycm) |
+| **PDEBench** | PDEBench: An Extensive Benchmark for Scientific Machine Learning | 1,245 | Math/Mechanics | [Link](https://github.com/pdebench/PDEBench) |
+| **algebrica** | Algebrica is free and open a mathematical knowledge base dedicated to clarity, structure, and conceptual coherence.  | 1,194 | Math/Mechanics | [Link](https://github.com/antoniolupetti/algebrica) |
+| **Data-Science-EBooks** | A curated collection of eBooks on Data Science, Machine Learning, and AI to help you learn and grow. | 1,012 | Math/Mechanics | [Link](https://github.com/aniketpotabatti/Data-Science-EBooks) |
+| **End-to-End-AI-for-Science** | This repository containts materials for End-to-End AI for Science | 287 | Math/Mechanics | [Link](https://github.com/openhackathons-org/End-to-End-AI-for-Science) |
 | **SARA** | Official Implementation for the ACL 2026 paper "SARA: Selective and Adaptive Retrieval-augmented Generation with Context Compression" | 257 | Efficiency | [Link](https://github.com/Ahren09/SARA) |
-| **eshkol** | High-Performance LISP-like language for Scientific Computing and AI written in C++ | 176 | Math/Mechanics | [Link](https://github.com/tsotchke/eshkol) |
+| **eshkol** | High-Performance LISP-like language for Scientific Computing and AI written in C++ | 177 | Math/Mechanics | [Link](https://github.com/tsotchke/eshkol) |
 | **Geoweaver** | boost data pipeline's tangibility, enhance research productivity, reduce work anxiety | 95 | Math/Mechanics | [Link](https://github.com/ESIPFed/Geoweaver) |
-| **awesome-ai-cae** | A curated list of 100+ AI-ready tools for Computer-Aided Engineering, ranked by an AI-Readiness Score (agent-callability: MCP, Python API, CLI, pip). CFD, FEA, SPH, DEM, differentiable simulation, neural operators, PINNs, MCP servers. | 70 | Math/Mechanics | [Link](https://github.com/kimimgo/awesome-ai-cae) |
+| **awesome-ai-cae** | A curated list of 100+ AI-ready tools for Computer-Aided Engineering, ranked by an AI-Readiness Score (agent-callability: MCP, Python API, CLI, pip). CFD, FEA, SPH, DEM, differentiable simulation, neural operators, PINNs, MCP servers. | 71 | Math/Mechanics | [Link](https://github.com/kimimgo/awesome-ai-cae) |
 | **rewrites.bio** | A manifesto for AI-assisted modernisation of bioinformatics software. | 61 | Efficiency | [Link](https://github.com/seqeralabs/rewrites.bio) |
 | **ZetaZero** | Z.E.T.A. Zero: Cognitive Construct & Persistent Memory for Local LLMs | 45 | Efficiency | [Link](https://github.com/H-XX-D/ZetaZero) |
 | **AIEnergyScore** | AI Energy Score: Initiative to establish comparable energy efficiency ratings for AI models. | 44 | Efficiency | [Link](https://github.com/huggingface/AIEnergyScore) |
